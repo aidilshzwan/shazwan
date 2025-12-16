@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- MANDATORY: Ensure responsiveness on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata | [Aidil Shazwan]</title>
+    <!-- Statement of Responsibility/Ownership -->
+    <meta name="author" content="[Aidil Shazwan] - IMD318 Individual Project">
+
+    <!-- Tambah Pautan CSS Luaran di sini -->
+    <link rel="stylesheet" href="style.css"> 
+    
+    <!-- Load Tailwind CSS via CDN for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Blok <style> telah dipadamkan di sini -->
+</head>
+<body>
+
+    <!-- 1. FIXED NAVIGATION BAR -->
+    <header class="header-nav bg-white">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-indigo-600 hover:text-indigo-800 transition duration-300">
+                        Aidil Shazwan's Portfolio
+                    </a>
+                </div>
+                <!-- Navigation Links -->
+                <div class="flex space-x-4">
+                    <a href="index.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Home</a>
+                    <!-- Active Link Styling -->
+                    <a href="biodata.html" class="text-white bg-indigo-600 px-3 py-2 rounded-md text-sm font-medium transition duration-300">Biodata</a>
+                    <a href="experience.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Experience</a>
+                    <a href="education.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Education</a>
+                    <a href="family.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Family</a>
+                    <a href="gallery.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Gallery</a>
+                    <a href="media.html" class="text-gray-900 hover:bg-indigo-500 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-300">Media Lab</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="py-16 sm:py-24">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-extrabold text-gray-900 border-b-4 border-indigo-500 inline-block pb-1">
+                    My Personal Biodata
+                </h1>
+                <p class="text-gray-500 mt-2">Essential personal and contact information.</p>
+            </div>
+
+            <!-- Profile Card (slow-fade-in delay-1 classes for slowmo effect) -->
+            <div class="bg-white p-8 rounded-2xl shadow-xl mb-12 border-t-4 border-indigo-600 slow-fade-in delay-1">
+                <div class="flex flex-col md:flex-row items-start md:space-x-8">
+                    <!-- Image/Avatar (Added ID and clickable class) -->
+                    <div class="mb-6 md:mb-0 flex-shrink-0">
+                        <!-- Imej tempatan: "images/A1.jpg". Placeholder digunakan sebagai fallback sekiranya imej tidak dimuatkan. -->
+                        <img src="images/A1.jpg" 
+                            alt="[Aidil Shazwan] Avatar" 
+                            id="profile-image" 
+                            class="clickable-image w-32 h-32 object-cover rounded-full border-4 border-gray-200 shadow-md"
+                            onerror="this.onerror=null; this.src='https://placehold.co/128x128/ccc/333?text=AVATAR';"
+                        >
+                        <!-- Teks untuk menunjukkan ia boleh diklik -->
+                        <p class="text-center text-xs text-gray-500 mt-2">Click to view full image</p>
+                    </div>
+
+                    <!-- 2. Definition List (<dl>) for Personal Details -->
+                    <div class="flex-grow">
+                        <h2 class="text-2xl font-bold text-gray-800 mb-4">Personal Details</h2>
+                        <dl class="space-y-3 text-gray-600">
+                            
+                            <!-- Definition Term (<dt>) and Definition Description (<dd>) -->
+                            <div>
+                                <dt class="font-medium text-gray-900 inline-block w-32">Full Name:</dt>
+                                <dd class="inline-block text-gray-700 font-semibold">[Aidil Shazwan Bin Azahari]</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-gray-900 inline-block w-32">Date of Birth:</dt>
+                                <dd class="inline-block">[29 June 2005]</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-gray-900 inline-block w-32">IC/Passport No:</dt>
+                                <dd class="inline-block">[050629080585]</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-gray-900 inline-block w-32">Address:</dt>
+                                <dd class="inline-block">[No 55 Jalan Seroja 1A Seksyen BB7 Bandar Bukit Beruntung <br> 48300 Rawang Selangor]</dd>
+                            </div>
+                            <div>
+                                <dt class="font-medium text-gray-900 inline-block w-32">Email:</dt>
+                                <dd class="inline-block">
+                                    <a href="mailto:youremail@uitm.edu.my" class="text-indigo-600 hover:underline">2023878592@uitm.edu.my</a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hobbies and Skills Section (slow-fade-in delay-2 classes for staggered slowmo effect) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 slow-fade-in delay-2">
+                
+                <!-- 3. Ordered List (<ol>) for Skills -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h2 class="text-xl font-bold mb-4 text-indigo-600">Top 5 Skills (Ordered List)</h2>
+                    <ol class="list-decimal list-inside text-gray-700 space-y-2 pl-4">
+                        <li><span class="font-medium">Web Content Management:</span> Proficient in HTML structure and basic styling.</li>
+                        <li><span class="font-medium">Database Handling:</span> Experience with SQL and database design principles.</li>
+                        <li><span class="font-medium">Time Management:</span> Excellent at meeting deadlines and prioritizing tasks.</li>
+                        <li><span class="font-medium">Problem-Solving:</span> Able to quickly identify and resolve technical issues.</li>
+                        <li><span class="font-medium">Team Collaboration:</span> Experienced in working on group projects effectively.</li>
+                    </ol>
+                </div>
+
+                <!-- Unordered List (Optional, for variety) -->
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h2 class="text-xl font-bold mb-4 text-indigo-600">My Favorite Hobbies</h2>
+                    <ul class="list-disc list-inside text-gray-700 space-y-2 pl-4">
+                        <li>Playing football.</li>
+                        <li>Playing video games.</li>
+                        <li>Try a new food or side dish.</li>
+                        <li>Exploring new places.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    
+    <!-- 4. FOOTER -->
+    <footer class="bg-gray-800 text-white py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm mb-2">
+                &copy; 2025 Aidil Shazwan. All Rights Reserved.
+            </p>
+            <p class="text-xs text-gray-400">
+                <span class="font-bold">Last Updated:</span> 1 December 2025
+            </p>
+            <a href="index.html" class="text-indigo-400 hover:text-indigo-300 text-sm mt-4 inline-block transition duration-300">
+                Back to Home
+            </a>
+        </div>
+    </footer>
+
+    <!-- 5. FULL VIEW MODAL (Overlay) -->
+    <div id="image-modal" class="modal-overlay">
+        <div class="modal-content">
+            <img id="modal-image-display" src="" alt="Full View Image" class="modal-image shadow-2xl">
+            <!-- Close Button -->
+            <button id="close-modal-btn" class="absolute top-4 right-4 text-white text-3xl font-bold p-2 bg-black/50 hover:bg-black/75 rounded-full transition duration-300 focus:outline-none" aria-label="Close Full Image View">
+                &times;
+            </button>
+        </div>
+    </div>
+
+    <!-- 6. JAVASCRIPT FOR MODAL FUNCTIONALITY (Dikekalkan kerana ia adalah fungsi, bukan gaya) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const profileImage = document.getElementById('profile-image');
+            const modal = document.getElementById('image-modal');
+            const modalImageDisplay = document.getElementById('modal-image-display');
+            const closeModalBtn = document.getElementById('close-modal-btn');
+
+            /**
+             * Function to open the modal
+             * @param {string} imgSrc - The source URL of the image to display.
+             */
+            function openModal(imgSrc) {
+                // Set the modal image source to the clicked image's source
+                modalImageDisplay.src = imgSrc;
+                // Add 'open' class to display the modal
+                modal.classList.add('open');
+            }
+
+            /**
+             * Function to close the modal
+             */
+            function closeModal() {
+                // Remove 'open' class to hide the modal
+                modal.classList.remove('open');
+            }
+
+            // Event listener for clicking the profile image
+            profileImage.addEventListener('click', () => {
+                const imgSrc = profileImage.src;
+                openModal(imgSrc);
+            });
+
+            // Event listener for the close button
+            closeModalBtn.addEventListener('click', closeModal);
+
+            // Event listener for clicking outside the image (on the overlay)
+            modal.addEventListener('click', (event) => {
+                // Check if the click target is the modal overlay itself, not the image inside
+                if (event.target === modal) {
+                    closeModal();
+                }
+            });
+
+            // Event listener for keyboard (Escape key)
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && modal.classList.contains('open')) {
+                    closeModal();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

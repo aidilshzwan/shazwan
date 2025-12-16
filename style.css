@@ -1,0 +1,222 @@
+/* Custom styles for the portfolio project */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9; /* Light background */
+    color: #333;
+}
+
+/* Fixed navigation bar styling */
+.header-nav {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+/* Hero section styling for background gradient */
+.hero-section {
+    background: linear-gradient(135deg, #4f46e5 0%, #a78bfa 100%); /* Indigo to Violet gradient */
+    color: white;
+    padding: 8rem 0;
+}
+
+/* Card styling for subtle depth */
+.nav-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+/* Custom styles for the portfolio project */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9; /* Light background */
+    color: #333;
+}
+
+/* Fixed navigation bar styling */
+.header-nav {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+/* Hero section styling for background gradient (Used on index.html) */
+.hero-section {
+    background: linear-gradient(135deg, #4f46e5 0%, #a78bfa 100%); /* Indigo to Violet gradient */
+    color: white;
+    padding: 8rem 0;
+}
+
+/* Card styling for subtle depth (Used on index.html) */
+.nav-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* --- Biodata Page Specific Styles (Dialihkan dari biodata.html) --- */
+
+/* Custom style for clickable image */
+.clickable-image {
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+.clickable-image:hover {
+    transform: scale(1.05);
+}
+
+/* Custom style for the modal overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); /* Dark semi-transparent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.modal-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 90%;
+    position: relative;
+}
+
+.modal-image {
+    display: block;
+    width: auto;
+    max-width: 100vw;
+    max-height: 100vh;
+    object-fit: contain;
+    border-radius: 0.75rem; /* rounded-xl */
+}
+
+/* --- SLOWMO EFFECT ADDITIONS --- */
+/* Keyframes for the slow-mo (fade-in/slide-up) effect */
+@keyframes slowFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* Start slightly below the final position */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Class to apply the slow-mo animation */
+.slow-fade-in {
+    opacity: 0; /* Ensure the element is hidden before animation starts */
+    animation: slowFadeIn 1.5s ease-out forwards; /* 1.5 second duration */
+}
+
+/* Classes for staggering the animation (delay-1 for first block, delay-2 for second) */
+.delay-1 {
+    animation-delay: 0.2s;
+}
+.delay-2 {
+    animation-delay: 0.5s;
+}
+/* --- END SLOWMO EFFECT ADDITIONS --- */
+/* Custom styles for the portfolio project (General) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f9; /* Light background */
+    color: #333;
+}
+
+/* Fixed navigation bar styling */
+.header-nav {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+/* Hero section styling for background gradient (From index.html) */
+.hero-section {
+    background: linear-gradient(135deg, #4f46e5 0%, #a78bfa 100%); /* Indigo to Violet gradient */
+    color: white;
+    padding: 8rem 0;
+}
+
+/* Card styling for subtle depth (From index.html) */
+.nav-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nav-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* --- EXPERIENCE PAGE STYLES --- */
+
+/* NEW: Page Load Fade-in Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Class applied to main content for animation */
+.fade-in-content {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* NEW: Enhanced Card Hover Effect (Lift) */
+.experience-card {
+    /* Ensures transition applies to the new transform property */
+    transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; 
+}
+
+.experience-card:hover {
+    transform: translateY(-8px); /* Lifts the card up slightly on hover */
+}
+
+/* CUSTOM MARKER STYLE using list-image-none and custom before element */
+.custom-list {
+    /* Remove default list styling */
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list li {
+    position: relative;
+    padding-left: 2rem; /* Space adjusted for the emoji */
+}
+
+/* The custom marker (Muscle emoji 💪🏻) */
+.custom-list li::before {
+    content: '💪🏻'; /* Replaced checkmark with muscle emoji */
+    font-size: 1.1rem; /* Adjust size for better visibility */
+    position: absolute;
+    left: 0;
+    top: 0; /* Adjust position vertically */
+    width: 1.5rem; /* Give more space for the emoji */
+    height: 1rem;
+    line-height: 1; 
+}

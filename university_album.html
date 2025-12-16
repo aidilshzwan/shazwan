@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- MESTI: Pastikan responsif pada semua peranti -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album: Kehidupan Universiti | Aidil Shazwan</title>
+    <meta name="author" content="Aidil Shazwan - IMD318 Individual Project">
+
+    <!-- Muat Naik Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Import fon Inter */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #212529;
+        }
+
+        /* Gaya bar navigasi tetap */
+        .header-nav {
+            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.08), 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+        
+        /* Gaya Kad Gambar */
+        .photo-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            border: 1px solid #e9ecef;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-4px); /* Angkat sedikit untuk kesan interaktif */
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVIGASI ATAS (Mengikut format gallery.html) -->
+    <header class="header-nav bg-white">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" aria-label="Main Navigation">
+            <div class="flex items-center justify-between h-16">
+                <!-- Logo/Nama Portfolio -->
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-extrabold text-gray-800 hover:text-indigo-600 transition duration-300">
+                        Aidil Shazwan's Portfolio
+                    </a>
+                </div>
+                <!-- Pautan Navigasi (Dibuat scrollable pada skrin kecil) -->
+                <div class="flex flex-shrink-0 space-x-2 sm:space-x-4 overflow-x-auto whitespace-nowrap">
+                    <a href="index.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Home</a>
+                    <a href="biodata.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Biodata</a>
+                    <a href="experience.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Experience</a>
+                    <a href="education.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Education</a>
+                    <a href="family.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Family</a>
+                    <!-- Pautan Aktif (Gallery) -->
+                    <a href="gallery.html" class="text-white bg-indigo-600 px-3 py-2 rounded-lg text-sm font-bold shadow-md hover:bg-indigo-700 transition duration-200">Gallery</a>
+                    <a href="media.html" class="text-gray-600 hover:bg-gray-100 hover:text-indigo-700 px-3 py-2 rounded-lg text-sm font-medium transition duration-200">Media Lab</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Bahagian Tajuk Album -->
+            <div class="mb-10 sm:mb-16">
+                <a href="gallery.html" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm inline-flex items-center">
+                    <span class="mr-1">&larr;</span> Back to Gallery
+                </a>
+                <h1 class="text-4xl font-extrabold text-gray-900 mt-2">
+                     University Life in UiTM
+                </h1>
+                <p class="text-lg text-gray-500 mt-1">Learning sessions, club activities, and memories with fellow comrades.</p>
+            </div>
+
+            <!-- GRID GAMBAR: 3 Kolum pada Skrin Besar, 2 Kolum pada Skrin Sederhana -->
+            <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                
+                <!-- Gambar 1/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni1.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[Kor Activity]</p>
+                        <p class="text-xs text-gray-500">[Semester 2 2024]</p>
+                    </div>
+                </div>
+
+                <!-- Gambar 2/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni2.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[Faqrul's Birthday]</p>
+                        <p class="text-xs text-gray-500">[Semester 3 2024]</p>
+                    </div>
+                </div>
+
+                <!-- Gambar 3/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni3.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[LCC Class]</p>
+                        <p class="text-xs text-gray-500">[Semester 2 2024]</p>
+                    </div>
+                </div>
+
+                <!-- Gambar 4/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni4.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[Gunung Ledang Waterfall]</p>
+                        <p class="text-xs text-gray-500">[Semester 2 2024]</p>
+                    </div>
+                </div>
+                
+                <!-- Gambar 5/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni5.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[Uni Nature Run]</p>
+                        <p class="text-xs text-gray-500">[Semester 1 2023]</p>
+                    </div>
+                </div>
+                
+                <!-- Gambar 6/6: Placeholder (Ganti dengan foto anda) -->
+                <div class="photo-card bg-white rounded-xl shadow-lg overflow-hidden">
+                    <img src="images/uni6.jpg" 
+                        alt="Foto Kehidupan Universiti" 
+                        class="w-full h-56 object-cover">
+                    <div class="p-4">
+                        <p class="text-sm font-semibold text-gray-800 mb-1">[Acitivity Kor]</p>
+                        <p class="text-xs text-gray-500">[Semester 3 2024]</p>
+                    </div>
+                </div>
+
+            </section>
+
+        </div>
+    </main>
+    
+    <!-- 2. KAKI LAMAN (Footer) -->
+    <footer class="bg-gray-900 text-white py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm mb-2">
+                &copy; 2025 Aidil Shazwan. All Rights Reserved. IMD318 Project.
+            </p>
+            <p class="text-xs text-gray-400">
+                <span class="font-semibold text-indigo-400">Album:</span> University Life.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
